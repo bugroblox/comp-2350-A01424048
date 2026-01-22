@@ -3,13 +3,13 @@ const app = express();
 
 const mysql = require('mysql2/promise');
 
-const port = process.env.PORT || 3017;
+const port = process.env.PORT || 25298;
 
 const dbConfig = {
-	host: "host",
-	user: "user",
-	password: "password",
-	database: "database",
+	host: "mysql-19fe7b5-epsil1clipse.b.aivencloud.com",
+	user: "avnadmin",
+	password: "pAVNS_NxF63Da_MmB4iWdXXiV",
+	database: "defaultdb",
 	multipleStatements: false
 };
 
